@@ -1,0 +1,53 @@
+{
+    "name":  "SAI Create iPad",
+    "identifier":  "dev.saicanvas.preview.ipad.source",
+    "subtitle":  "SAI Create iPad 预览版更新源",
+    "description":  "SAI Create iPad 官方个人发布源，用于 SideStore / AltStore 自动识别版本更新。",
+    "iconURL":  "https://raw.githubusercontent.com/anjaymi/sai-create-ipad/main/icon.png",
+    "website":  "https://github.com/anjaymi/sai-create-ipad",
+    "tintColor":  "#3D6BC7",
+    "featuredApps":  [
+                         "dev.saicanvas.preview.ipad"
+                     ],
+    "apps":  [
+                 {
+                     "name":  "SAI Create",
+                     "bundleIdentifier":  "dev.saicanvas.preview.ipad",
+                     "developerName":  "anjaymi",
+                     "subtitle":  "SAI 风格 iPad 绘画工作区",
+                     "localizedDescription":  "专为 iPad 打造的 SAI 风格绘画应用，支持 Apple Pencil 压感、专业/简约双模式与 CSP 笔刷素材导入。",
+                     "iconURL":  "https://raw.githubusercontent.com/anjaymi/sai-create-ipad/main/icon.png",
+                     "tintColor":  "#3D6BC7",
+                     "category":  "graphics",
+                     "version":  "1.0.338",
+                     "versionDate":  "2026-12-09T13:05:00+08:00",
+                     "versionDescription":  "新增 400ms 方案 B 开屏动效与深浅色自适应启动页；包含 iPad 压感、全屏默认模式与专业模式双侧栏修复。",
+                     "downloadURL":  "https://github.com/anjaymi/sai-create-ipad/releases/download/ipad-v1.0.338/SAI-Create-iPad-1.0.338.ipa",
+                     "size":  19139258,
+                     "minOSVersion":  "17.0",
+                     "versions":  [
+                                      {
+                                          "version":  "1.0.338",
+                                          "buildVersion":  "338",
+                                          "date":  "2026-12-09T13:05:00+08:00",
+                                          "localizedDescription":  "新增 400ms 方案 B 开屏动效与深浅色自适应启动页；包含 iPad 压感、全屏默认模式与专业模式双侧栏修复。",
+                                          "downloadURL":  "https://github.com/anjaymi/sai-create-ipad/releases/download/ipad-v1.0.338/SAI-Create-iPad-1.0.338.ipa",
+                                          "size":  19139258,
+                                          "minOSVersion":  "17.0",
+                                          "sha256":  "325979b5e17e1f04755081c12ea42bb2de32c9b4f530afa8233ca2bb9a1dd355"
+                                      }
+                                  ],
+                     "appPermissions":  {
+                                            "entitlements":  [
+
+                                                             ],
+                                            "privacy":  {
+
+                                                        }
+                                        }
+                 }
+             ],
+    "news":  [
+
+             ]
+}
