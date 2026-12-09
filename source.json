@@ -19,13 +19,23 @@
       "iconURL": "https://raw.githubusercontent.com/anjaymi/sai-create-ipad/main/icon.png",
       "tintColor": "#3D6BC7",
       "category": "graphics",
-      "version": "1.0.340",
-      "versionDate": "2026-12-09T05:45:37Z",
-      "versionDescription": "1. 将 NAI4 · NovelAI 与 Stable Diffusion WebUI 彻底分离为外置加密插件包（.saiext），主程序不再内置 AI 插件与画师词库。\n2. 插件中心新增「外置扩展」凭码下载流程，下载后自动校验 SHA-256、解密并释放画师词库，卸载时自动清理关联资源。\n3. 移除默认静态 NAI4 菜单入口，保留 400ms 方案 B 开屏动效、Apple Pencil 压感、默认全屏与专业模式双侧栏修复。\n4. 精简包体 18.27 MB，剔除全部 Android 预测模型与外置 NAI4 资源。",
-      "downloadURL": "https://github.com/anjaymi/sai-create-ipad/releases/download/ipad-v1.0.340/SAI-Create-iPad-1.0.340.ipa",
-      "size": 19155266,
+      "version": "1.0.341",
+      "versionDate": "2026-12-09T15:25:00+08:00",
+      "versionDescription": "1. 新增 iPad 端应用内更新弹窗：启动 3 秒后静默检测 SideStore 源，弹窗展示完整更新说明，支持一键唤起 SideStore / AltStore 更新、复制源地址或「忽略此版本」。\n2. 设置 →「备份恢复」新增「应用更新（iPad · SideStore）」手动检查卡片，画廊顶部栏与设置入口新增非打扰更新角标。\n3. 包含 1.0.340 外置加密 AI 插件分离（主包 0 内置 AI/预测模型资源，精简包体）。",
+      "downloadURL": "https://github.com/anjaymi/sai-create-ipad/releases/download/ipad-v1.0.341/SAI-Create-iPad-1.0.341.ipa",
+      "size": 19184298,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.0.341",
+          "buildVersion": "341",
+          "date": "2026-12-09T15:25:00+08:00",
+          "localizedDescription": "1. 新增 iPad 端应用内更新弹窗：启动 3 秒后静默检测 SideStore 源，弹窗展示完整更新说明，支持一键唤起 SideStore / AltStore 更新、复制源地址或「忽略此版本」。\n2. 设置 →「备份恢复」新增「应用更新（iPad · SideStore）」手动检查卡片，画廊顶部栏与设置入口新增非打扰更新角标。\n3. 包含 1.0.340 外置加密 AI 插件分离（主包 0 内置 AI/预测模型资源，精简包体）。",
+          "downloadURL": "https://github.com/anjaymi/sai-create-ipad/releases/download/ipad-v1.0.341/SAI-Create-iPad-1.0.341.ipa",
+          "size": 19184298,
+          "sha256": "0c1ac0e2fd29f7bfb55cf0f2dff8d1cda8c1eac301122b63f95e9a9266470cde",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.340",
           "buildVersion": "340",
