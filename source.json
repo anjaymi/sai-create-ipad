@@ -19,13 +19,23 @@
       "iconURL": "https://raw.githubusercontent.com/anjaymi/sai-create-ipad/main/icon.png",
       "tintColor": "#3D6BC7",
       "category": "graphics",
-      "version": "1.0.341",
-      "versionDate": "2026-12-09T15:25:00+08:00",
-      "versionDescription": "1. 新增 iPad 端应用内更新弹窗：启动 3 秒后静默检测 SideStore 源，弹窗展示完整更新说明，支持一键唤起 SideStore / AltStore 更新、复制源地址或「忽略此版本」。\n2. 设置 →「备份恢复」新增「应用更新（iPad · SideStore）」手动检查卡片，画廊顶部栏与设置入口新增非打扰更新角标。\n3. 包含 1.0.340 外置加密 AI 插件分离（主包 0 内置 AI/预测模型资源，精简包体）。",
-      "downloadURL": "https://github.com/anjaymi/sai-create-ipad/releases/download/ipad-v1.0.341/SAI-Create-iPad-1.0.341.ipa",
-      "size": 19184298,
+      "version": "1.0.342",
+      "versionDate": "2026-12-09T16:12:00+08:00",
+      "versionDescription": "1. 修复无限参考画布左下角快捷弹窗（以及紧凑浮窗下的左上角分组/.pur 弹窗）越出浮窗边界后点击无反应的问题。\n2. 为参考画布快捷弹窗补充全屏轻点关闭遮罩与 Apple Pencil / 触控 UI 命中隔离。\n3. 包含 1.0.341 iPad 应用内更新弹窗（跳转 SideStore / 忽略此版本）与 1.0.340 外置加密 AI 插件分离。",
+      "downloadURL": "https://github.com/anjaymi/sai-create-ipad/releases/download/ipad-v1.0.342/SAI-Create-iPad-1.0.342.ipa",
+      "size": 19184877,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "1.0.342",
+          "buildVersion": "342",
+          "date": "2026-12-09T16:12:00+08:00",
+          "localizedDescription": "1. 修复无限参考画布左下角快捷弹窗（以及紧凑浮窗下的左上角分组/.pur 弹窗）越出浮窗边界后点击无反应的问题。\n2. 为参考画布快捷弹窗补充全屏轻点关闭遮罩与 Apple Pencil / 触控 UI 命中隔离。\n3. 包含 1.0.341 iPad 应用内更新弹窗（跳转 SideStore / 忽略此版本）与 1.0.340 外置加密 AI 插件分离。",
+          "downloadURL": "https://github.com/anjaymi/sai-create-ipad/releases/download/ipad-v1.0.342/SAI-Create-iPad-1.0.342.ipa",
+          "size": 19184877,
+          "sha256": "19a9dd254de4318cd63861f4644e39ff6feead2fcf622ac320b9429119d439e0",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.341",
           "buildVersion": "341",
